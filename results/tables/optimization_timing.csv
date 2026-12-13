@@ -1,0 +1,9 @@
+phase,time_s
+training_s11_min_s,37.13895810000031
+training_f_res_s,44.33928200000082
+training_bw_s,64.34558310000011
+training_total_s,145.87560980000035
+optimization_8_seeds_s,9.102529999999206
+random_search_s,6.193046700000195
+final_prediction_and_save_s,0.02111810000042169
+total_s,161.21203909999986

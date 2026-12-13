@@ -1,0 +1,7 @@
+scenario,N_direct,direct_min,construction_h,cibles_equilibre
+jeu complet (375 sim. mesurées + 8 vérifications),50,12.717777777777776,1.997490632351852,10.243730090261517
+jeu complet (375 sim. mesurées + 8 vérifications),100,25.435555555555553,1.997490632351852,4.9083292977531245
+jeu complet (375 sim. mesurées + 8 vérifications),200,50.871111111111105,1.997490632351852,2.4040509871774023
+"jeu réduit (200 simulations, extrapolé de la courbe d'apprentissage)",50,12.717777777777776,1.2217061879074074,6.265275158657841
+"jeu réduit (200 simulations, extrapolé de la courbe d'apprentissage)",100,25.435555555555553,1.2217061879074074,3.0020347421063347
+"jeu réduit (200 simulations, extrapolé de la courbe d'apprentissage)",200,50.871111111111105,1.2217061879074074,1.470366829015593

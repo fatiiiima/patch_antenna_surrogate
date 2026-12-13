@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Projets CST (lourds et réservés à l'usage éducatif)
+/cst/
+
+# Divers
+.vscode/
+.DS_Store
+Thumbs.db

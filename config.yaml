@@ -1,0 +1,22 @@
+seed: 0
+fixed: {er: 4.3, h: 1.6, tand: 0.025}
+bounds:                 # domaine global de recherche
+  W:  [30, 46]
+  L:  [26, 33]
+  xf: [1, 11]
+bounds_lhs:             # domaine de la comparaison grille / LHS = enveloppe de la grille
+  W:  [32, 44]
+  L:  [27, 31]
+  xf: [3, 10]
+n_lhs: 200
+grid:
+  W:  [32, 35, 38, 41, 44]
+  L:  [27, 28, 29, 30, 31]
+  xf: [3, 4.75, 6.5, 8.25, 10]
+f_range_ghz: [1.0, 4.0]
+f_window_ghz: [1.8, 3.0]
+n_freq_analytic: 1201
+n_cst: 300
+n_analytic: 3000
+target: {f0_ghz: 2.45, s11_max_db: -20}
+n_test: 75
